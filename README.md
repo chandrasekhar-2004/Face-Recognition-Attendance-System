@@ -36,6 +36,15 @@ FaceRecognitionProject/
 3. Run the face recognition system.
 4. Attendance is saved automatically.
 
+   
+## 📸 Project Screenshots
+
+### Face Recognition
+![Face Recognition](images/face-recognition.png)
+
+### Attendance Record
+![Attendance Record](images/attendance.png)
+
 ## 👨‍💻 Author
 
 **Chandra Sekhar G**
